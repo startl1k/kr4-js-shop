@@ -10,7 +10,7 @@
 ## Репозиторий и публикация
 
 - Репозиторий: https://github.com/startl1k/kr4-js-shop
-- Адрес GitHub Pages после успешного развёртывания: https://startl1k.github.io/kr4-js-shop/
+- Опубликованный сайт (GitHub Pages): https://startl1k.github.io/kr4-js-shop/
 
 ## Основа проекта
 
