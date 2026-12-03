@@ -1,0 +1,79 @@
+<!doctype html>
+    <html lang="ru">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="Учебный магазин техники Nord Shop">
+      <title>Каталог — Nord Shop</title>
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/responsive.css">
+      <script src="js/data.js" defer></script>
+<script src="js/cart.js" defer></script>
+<script src="js/catalog.js" defer></script>
+<script src="js/validation.js" defer></script>
+<script src="js/main.js" defer></script>
+    </head>
+    <body>
+      <a class="skip-link" href="#main">Перейти к содержимому</a>
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="index.html">NORD / SHOP</a>
+          <details class="menu" open>
+            <summary>Меню магазина</summary>
+            <nav aria-label="Основная навигация"><ul class="actions"><li><a href="index.html">Главная</a></li><li><a href="catalog.html" aria-current="page">Каталог</a></li><li><a href="cart.html">Корзина (<span data-cart-count>0</span>)</a></li><li><a href="order.html">Заявка</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+          </details>
+        </div>
+      </header>
+      <main id="main" class="container" tabindex="-1">
+    <h1>Каталог</h1>
+    <div class="catalog-layout">
+      <aside class="panel filters" aria-label="Настройки каталога">
+        <div class="field">
+          <label for="search">Поиск по названию</label>
+          <input id="search" type="search" placeholder="Например, наушники">
+        </div>
+        <div class="field">
+          <label for="category">Категория</label>
+          <select id="category">
+            <option value="all">Все категории</option>
+            <option value="audio">Аудио</option>
+            <option value="accessories">Аксессуары</option>
+            <option value="home">Для дома</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sort">Сортировка</label>
+          <select id="sort">
+            <option value="default">По умолчанию</option>
+            <option value="price-asc">Сначала дешевле</option>
+            <option value="price-desc">Сначала дороже</option>
+            <option value="title">По названию</option>
+          </select>
+        </div>
+        <label class="check" for="available">
+          <input id="available" type="checkbox">
+          <span>Только в наличии</span>
+        </label>
+        <button id="reset" class="secondary" type="button">Сбросить фильтры</button>
+      </aside>
+      <section aria-labelledby="results-title">
+        <h2 id="results-title">Товары</h2>
+        <p id="result-count" role="status"></p>
+        <div id="catalog-grid" class="product-grid"></div>
+        <div id="empty" class="empty" hidden>
+          <h3>Ничего не найдено</h3>
+          <p>Попробуйте другое название или сбросьте фильтры.</p>
+          <button id="empty-reset" type="button">Показать все товары</button>
+        </div>
+        <p class="status" data-shop-status role="status"></p>
+      </section>
+    </div>
+    </main>
+      <footer class="site-footer">
+        <div class="container">
+          <strong>Nord Shop</strong>
+          <p>Учебный интернет-магазин. Продажи и отправка данных не осуществляются.</p>
+        </div>
+      </footer>
+    </body>
+    </html>

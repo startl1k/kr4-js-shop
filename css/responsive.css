@@ -1,0 +1,26 @@
+/* Start with the mobile layout. */
+.features { margin-block: 1.5rem; }
+.product-grid { grid-template-columns: minmax(0, 1fr); }
+.contact-grid { margin-top: 1.5rem; }
+
+@media (min-width: 640px) {
+  .header-inner { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .features { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .full { grid-column: 1 / -1; }
+  .mobile-specs { display: none; }
+  .desktop-specs { display: block; }
+}
+
+@media (min-width: 768px) {
+  .hero { grid-template-columns: 1.1fr 1fr; }
+  .product-layout, .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .product-layout { align-items: start; }
+}
+
+@media (min-width: 1024px) {
+  .catalog-layout { grid-template-columns: 240px minmax(0, 1fr); }
+  .filters { position: sticky; top: 1rem; }
+  .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
